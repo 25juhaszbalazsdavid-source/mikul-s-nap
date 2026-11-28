@@ -1,6 +1,6 @@
 body {
     display: flex;
-    background-color: #1C17A1;
+    background-color: #02005a;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-size: large;
     justify-content: center;
@@ -14,7 +14,8 @@ body {
     color: burlywood;
     gap: 20px;
     grid-template-columns: 1fr 2fr 1fr;
-    grid-template-rows: repeat(1fr,6);
+    grid-template-rows: repeat(1fr,7);
+    width:100%;
 }
 
 .header {
@@ -23,7 +24,12 @@ body {
         padding: 20px;
         border-bottom-left-radius: 10px;
         border-bottom-right-radius: 10px;
-        
+        text-align: center;
+        font-size: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
 }
 .nav {
     grid-column:1 / 4;
@@ -33,6 +39,12 @@ body {
     position:sticky;
     top: 0px;
     margin-bottom: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
    
 }
 .box1 {
@@ -63,16 +75,25 @@ body {
     border-radius: 10px;
     margin-bottom: 50px;
 }
-.footer {
+.box5 {
     grid-column: 2;
     background-color: antiquewhite;
     padding: 20px;
     border-radius: 10px;
+    margin-bottom: 50px;
+}
+.footer {
+    grid-column: 1 / 4;
+    background-color: antiquewhite;
+    padding: 20px;
 }
 .link {
     text-decoration: none;
     color:burlywood;
+    font-weight: bold;
     
-    
-    
+}
+#logo {
+    width: 200px;
+    height:200px;
 }
