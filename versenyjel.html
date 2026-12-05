@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        var subjectObject = {
+            "Jelenkezés": {
+                "": ["sa"],
+                "CSS": ["sa"],
+                "JavaScript": ["sa"]    
+            },
+            "Adományozás": {
+                "PHP": ["sa"],
+                "SQL": [""]
+            }
+        }
+        window.onload = function() {
+            var subjectSel = document.getElementById("subject");
+            var topicSel = document.getElementById("topic");
+            var chapterSel = document.getElementById("chapter");
+            for (var x in subjectObject) {
+                subjectSel.options[subjectSel.options.length] = new Option(x, x);
+            }
+            subjectSel.onchange = function() {
+                //empty Chapters- and Topics- dropdowns
+                chapterSel.length = 1;
+                topicSel.length = 1;
+                //display correct values
+                for (var y in subjectObject[this.value]) {
+                topicSel.options[topicSel.options.length] = new Option(y, y);
+                }
+            }
+            topicSel.onchange = function() {
+                //empty Chapters dropdown
+                chapterSel.length = 1;
+                //display correct values
+                var z = subjectObject[subjectSel.value][this.value];
+                for (var i = 0; i < z.length; i++) {
+                chapterSel.options[chapterSel.options.length] = new Option(z[i], z[i]);
+                }
+            }
+        }
+    </script>
+
+    <title>Document</title>
+</head>
+<body>
+    <div class = "container">
+        <div class="header">
+            <img src="./mecwartlogo.png" alt="Mechwart"id ="logo">
+            <h1>Mikulásnap<br>Mechwartban</h1>
+        </div>
+        <nav class="nav">
+            <a href="https://www.dszcmechwart.hu/"class="link" target="_blank">Mechwart</a><a href="mikulas.html"class="link">Főoldal</a><a href="rudolf.html"class="link" target="_blank">Programok</a><a href="Íjas.html"class="link" target="_blank">Versenyek</a><a href="táncos.html"class="link" target="_blank">Adományozás</a>
+        </nav>
+        <div  id="registration_form">
+            <h1>Mi a mikulásnap?</h1>
+            <input type="text" placeholder="Név"><input type="text" placeholder="Osztály">
+            <form name="form1" id="form1" action="/action_page.php">
+                Subjects: <select name="subject" id="subject">
+                    <option value="" selected="selected">Select subject</option>
+                </select>
+                <br><br>
+                Topics: <select name="topic" id="topic">
+                    <option value="" selected="selected">Please select subject first</option>
+                </select>
+                <br><br>
+                Chapters: <select name="chapter" id="chapter">
+                    <option value="" selected="selected">Please select topic first</option>
+                </select>
+                <br><br>
+                <input type="button" value="Beküldés" onclick="alert('Köszönjük a jelentkezést!')">
+            </form>
+        </div>
+        <div class="footer">footer</div>
+    </div> 
+</body>
+</html>
+
+
+
