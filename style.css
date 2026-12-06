@@ -127,7 +127,7 @@ a:hover{
 	font-size: 50px;
 	color: white;
 	position: absolute;
-	top: 50vh;
+	top: 0px;
 }
 
 @keyframes snowfall {
