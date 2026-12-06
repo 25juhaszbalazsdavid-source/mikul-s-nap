@@ -11,10 +11,10 @@ body {
 .container {
     z-index: 1;
     display: grid;
-    color: burlywood;
+    color: #6e1818;
     gap: 20px;
     grid-template-columns: 1fr 2fr 1fr;
-    grid-template-rows: repeat(1fr,7);
+    grid-template-rows: repeat(1fr,8);
     width:100%;
 }
 
@@ -45,6 +45,7 @@ body {
     padding: 15px;
     padding-left: 30px;
     padding-right: 30px;
+	border: 2px solid #175f15;
    
 }
 .box1 {
@@ -53,6 +54,7 @@ body {
     padding: 20px;
     border-radius: 10px;
     margin-bottom: 50px;
+	border: 2px solid #175f15;
 }
 .box2 {
     grid-column: 2;
@@ -60,6 +62,7 @@ body {
     padding: 20px;
     border-radius: 10px;
     margin-bottom: 50px;
+	border: 2px solid #175f15;
 }
 .box3 {
     grid-column: 2;
@@ -67,6 +70,7 @@ body {
     padding: 20px;
     border-radius: 10px;
     margin-bottom: 50px;
+	border: 2px solid #175f15;
 }
 .box4 {
     grid-column: 2;
@@ -74,6 +78,7 @@ body {
     padding: 20px;
     border-radius: 10px;
     margin-bottom: 50px;
+	border: 2px solid #175f15;
 }
 .box5 {
     grid-column: 2;
@@ -81,15 +86,25 @@ body {
     padding: 20px;
     border-radius: 10px;
     margin-bottom: 50px;
+	border: 2px solid #175f15;
+}
+.box6 {
+    grid-column: 2;
+    background-color: antiquewhite;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 50px;
+	border: 2px solid #175f15;
 }
 .footer {
     grid-column: 1 / 4;
     background-color: antiquewhite;
     padding: 20px;
+	border: 2px solid #175f15;
 }
 .link {
     text-decoration: none;
-    color:burlywood;
+    color:#6e1818;
     font-weight: bold;
     padding: 10px;
 }
@@ -129,6 +144,31 @@ a:hover{
 	position: absolute;
 	top: 50vh;
 }
+input[type="text"]{
+	margin: 5px;
+	padding: 5px;
+	border-radius: 5px;
+	border: 2px solid #175f15;
+	color: #6e1818;
+	font-weight: bold;
+}
+input[type="button"]{
+	margin: 5px;
+	padding: 10px;
+	border-radius: 5px;
+	border: 2px solid #175f15;
+	color: #6e1818;
+	font-weight: bold;
+}
+#jelentkezes{
+	margin: 5px;
+	padding: 5px;
+	border-radius: 5px;
+	border: 2px solid #175f15;
+	color: #6e1818;
+	font-weight: bold;
+}
+
 
 @keyframes snowfall {
 	0% {
