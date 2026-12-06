@@ -44,7 +44,7 @@
         }
     </script>
 
-    <title>Document</title>
+    <title>Jelentkezés</title>
 </head>
 <body>
     <div class = "container">
@@ -55,26 +55,23 @@
         <nav class="nav">
             <a href="https://www.dszcmechwart.hu/"class="link" target="_blank">Mechwart</a><a href="mikulas.html"class="link">Főoldal</a><a href="rudolf.html"class="link" target="_blank">Programok</a><a href="Íjas.html"class="link" target="_blank">Versenyek</a><a href="táncos.html"class="link" target="_blank">Adományozás</a>
         </nav>
-        <div  id="registration_form">
+        <div  id="registration_form" class="box6">
             <h1>Mi a mikulásnap?</h1>
             <input type="text" placeholder="Név"><input type="text" placeholder="Osztály">
             <form name="form1" id="form1" action="/action_page.php">
-                Subjects: <select name="subject" id="subject">
-                    <option value="" selected="selected">Select subject</option>
+                <select name="subject" id="subject">
+                    <option value="" selected="selected"></option>
                 </select>
                 <br><br>
-                Topics: <select name="topic" id="topic">
-                    <option value="" selected="selected">Please select subject first</option>
+                <select>
+                    <option value="" disabled="disabled" selected="selected">Please select a name</option>
+                    <option value="1">One</option>
+                    <option value="2">Two</option>
                 </select>
-                <br><br>
-                Chapters: <select name="chapter" id="chapter">
-                    <option value="" selected="selected">Please select topic first</option>
-                </select>
-                <br><br>
                 <input type="button" value="Beküldés" onclick="alert('Köszönjük a jelentkezést!')">
             </form>
         </div>
-        <div class="footer">Nincs nagyobb öröm mit az ajándékozás.</div>
+        <div class="footer">Nincs nagyobb öröm mint az ajándékozás.</div>
     </div> 
 </body>
 </html>
