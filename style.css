@@ -168,7 +168,11 @@ input[type="button"]{
 	color: #6e1818;
 	font-weight: bold;
 }
-
+#osszeg{
+	height: 50px;
+	width: 300px;
+	font-size: 25px;
+}
 
 @keyframes snowfall {
 	0% {
