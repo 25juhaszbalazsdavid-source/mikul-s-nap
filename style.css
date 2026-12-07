@@ -145,7 +145,7 @@ a:hover{
 	font-size: 50px;
 	color: white;
 	position: absolute;
-	top: 0px;
+	top: 25vh;
 }
 input[type="text"]{
 	margin: 5px;
